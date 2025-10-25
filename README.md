@@ -22,11 +22,11 @@ To run this project locally:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/hs024/social-links-profile.git
+   git clone https://github.com/hs024/social-links-profile-main.git
    ```
 2. Navigate to the project directory:
    ```bash
-   cd social-links-profile
+   cd social-links-profile-main
    ```
 3. Open `index.html` in your browser to view the project.
 
@@ -56,5 +56,5 @@ _Included design preview (see `./preview.jpg`). The project mirrors both mobile 
 
 ## Deployment
 I hosted the finished project using GitHub Pages.  
-
+https://hs024.github.io/social-links-profile-main/
 
