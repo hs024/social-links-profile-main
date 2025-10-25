@@ -1,0 +1,103 @@
+:root{
+--Green: hsl(75, 94%, 57%) ;
+--White: hsl(0, 0%, 100%) ;
+--Grey700: hsl(0, 0%, 20%) ;
+--Grey800: hsl(0, 0%, 12%);
+ --Grey900: hsl(0, 0%, 8%)
+}
+@import "./assets/fonts/Inter-VariableFont_slnt\,wght.ttf";
+
+@font-face {
+    font-family: 'Inter';
+    src: url("./assets/fonts/Inter-VariableFont_slnt\,wght.ttf");
+    font-style: normal;
+    font-weight: 400;
+}
+body{
+    background-color: black;
+    display: flex;
+        justify-content: center;
+        align-items: center;
+            flex-direction: column;
+            color: var(--White);
+    /* height:100vh; */
+    font-size: 14px;
+            
+}
+#main{
+    margin-top: 20px;
+    font-family: 'Inter';
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+    background-color: var(--Grey800);
+    /* border: 2px solid red; */
+    width: 316px;
+    height: 544px;
+    border-radius: 12px;
+    padding: 30px;
+    
+}
+#image{
+    /* border: 1px solid red; */
+    border-radius: 50%;
+    width:95px ;
+}
+header{
+    font-weight: 900;
+    font-size: 25px;
+    
+}
+#location{
+    /* font-weight: 600; */
+    margin-top: 2px;
+    color: var(--Green);
+    text-align: center;
+}
+#detail{
+    margin-top: 20px;
+}
+#skills{
+   
+        width: 316px;
+        /* border: 2px solid red; */
+        
+}
+#skills ol{
+    list-style-type: none;
+    /* width: 100%; */
+    /* border: 2px solid blue; */
+    display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        padding: 0px;
+}
+#skills ol li{
+    background-color: var(--Grey700);
+    margin-bottom: 20px;
+    width: 316px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    text-align: center;
+    /* font-size: 16px; */
+    font-weight: 700;
+    /* border: 2px solid antiquewhite; */
+    border-radius: 10px;
+}
+#skills ol li:last-of-type{
+    margin-bottom: 0px;
+}
+#skills ol li:active{
+    background-color: var(--Green);
+}
+#skills ol li:hover{
+    background-color: var(--Green);
+}
+@media screen and (width<400px){
+    #main{
+        width: 344px;
+        /* height: 70%; */
+    }
+}
